@@ -9,8 +9,8 @@ from lights import *
 from material import REFLECTIVE, OPAQUE, TRANSPARENT, Material
 from BMPTexture import BMPTexture
 
-width = 250
-height = 250
+width = 300
+height = 300
 
 screen = pygame.display.set_mode((width, height), pygame.SCALED)
 clock = pygame.time.Clock()
